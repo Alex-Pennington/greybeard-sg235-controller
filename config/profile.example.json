@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "profile_id": "UNVERIFIED_EXAMPLE",
+  "hardware_verified": false,
+  "physical_control_allowed": false,
+  "integrated_tuning_approved": false,
+  "nano_variant": null,
+  "cable_mapping": null,
+  "signal_levels": null,
+  "jumper_configuration": null,
+  "independent_inhibit_verified": false,
+  "rf_detector_verified": false,
+  "tune_power_limit_mw": null,
+  "operating_power_limit_mw": null,
+  "timings_ms": {"reset_pulse": null, "settle": null, "match_max_age": null, "observation_max_age": null, "heartbeat_timeout": null, "tune_window": null},
+  "calibrations": null,
+  "approved_by": null
+}

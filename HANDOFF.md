@@ -1,0 +1,9 @@
+# First coding assignment — M1
+
+Proposed repository Alex-Pennington/greybeard-sg235-controller, base main, branch feat/m1-simulator-core. Read AGENTS.md and all docs. Review conflicts and open decisions; do not treat this baseline as approved physical design.
+
+Implement a Python 3.11+ standard-library reference simulator in host/greybeard_sg235, with mock HAL, fake clock, explicit observation validity/age, match context generation, deterministic state machine, bounded JSON-lines CLI and synthetic peer status. No hardware drivers or physical I/O. Keep commands and observations independent. Model both tune and operational permission as synthetic outputs, not actual PTT or exciter commands. Neither controller is authorized to initiate RF.
+
+Sequence: (1) requirements-to-tests matrix; (2) HAL and event traces; (3) state machine and invariants; (4) protocol/session validation; (5) two-controller stub integration and T01–T18; (6) reproducibility docs and results. For timing and thresholds use explicit fixture values only. Model missing/contradictory observations and delayed/failing outputs; never substitute a real measurement. Include a test of the SG-500 baseline conflict: bypass TX is disallowed in v0, so integrated tuning remains blocked until a separately reviewed architecture permits bounded manual low-power tuning without amplification. Do not edit SG-500 repository.
+
+Acceptance: `python3 -m unittest discover -s tests -v` or documented equivalent exits zero; fixed-seed invariant traces reproducible; all listed M1 cases covered; unverified profile cannot arm; loss of tuner/peer state revokes synthetic permissions; no automatic carrier, retry, reset or restoration; no device/network dependencies. Add host-only CI if feasible, with pinned runner/toolchain and no secrets. Report tests actually run, remaining questions, diff and commit SHA; open PR if authorized. Stop at M1 gate; do not begin M2.

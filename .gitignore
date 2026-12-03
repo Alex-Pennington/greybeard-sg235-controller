@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.pio/
+build/
+*.log
+.env
+config/local*
+private/
+bench/private/

@@ -1,0 +1,3 @@
+# Bench record — blank template, not authorization
+
+Record ID/date/operator/reviewer; approved scope and gate; redacted hardware revision, firmware SHA/profile; instruments/calibration/range/uncertainty; fixture rating, isolation, emergency stop; cable and jumper evidence; independent inhibit and RF absence evidence; commanded vs observed traces; measured RF/DC/thermal values; criterion and PASS/FAIL/BLOCKED/NOT RUN; deviations, corrective actions and signoff. Actual records private; only sanitized summaries committed. Stop for unexpected RF, excess power/temperature, invalid observation or uncertain interlock. No RF work without explicit authorization and qualified installation. Do not store communications content.
